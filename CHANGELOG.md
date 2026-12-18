@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-07)
+## Unreleased (2026-12-18)
 
 <section class="features">
 
@@ -34,6 +34,17 @@ This release closes the following issue:
 
 <details>
 
+-   [`0759263`](https://github.com/stdlib-js/stdlib/commit/075926328a39e91e3d7d57e8dca11d8def84ca34) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/variance` [(#16885)](https://github.com/stdlib-js/stdlib/pull/16885) _(by Razeen Shaheed)_
+-   [`84329df`](https://github.com/stdlib-js/stdlib/commit/84329dfe4dfc4d330d09272d3243a2a206c9e390) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/stdev` [(#16884)](https://github.com/stdlib-js/stdlib/pull/16884) _(by Razeen Shaheed)_
+-   [`e5ae1b9`](https://github.com/stdlib-js/stdlib/commit/e5ae1b947630632e8e88aff4e1dcc8dce214b325) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/kurtosis` [(#16881)](https://github.com/stdlib-js/stdlib/pull/16881) _(by Razeen Shaheed)_
+-   [`43c84ee`](https://github.com/stdlib-js/stdlib/commit/43c84ee76ddd85a7f290daac4ee37b9c20bf7a01) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/mode` [(#16882)](https://github.com/stdlib-js/stdlib/pull/16882) _(by Razeen Shaheed)_
+-   [`115ae2d`](https://github.com/stdlib-js/stdlib/commit/115ae2d790e650c85f8b882cfa753e554064be48) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/entropy` [(#16880)](https://github.com/stdlib-js/stdlib/pull/16880) _(by Razeen Shaheed)_
+-   [`4018f2d`](https://github.com/stdlib-js/stdlib/commit/4018f2dbc247c41e6ef52ea29de74b18f2a387a6) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/skewness` [(#16883)](https://github.com/stdlib-js/stdlib/pull/16883) _(by Razeen Shaheed)_
+-   [`b0b3602`](https://github.com/stdlib-js/stdlib/commit/b0b3602f5aac504e2b11442371f968db3c723f52) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/quantile` [(#16827)](https://github.com/stdlib-js/stdlib/pull/16827) _(by Razeen Shaheed)_
+-   [`68415c2`](https://github.com/stdlib-js/stdlib/commit/68415c2abdef58afef48878cd7279a00346855f0) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/mean` [(#16828)](https://github.com/stdlib-js/stdlib/pull/16828) _(by Razeen Shaheed)_
+-   [`d8cb4b1`](https://github.com/stdlib-js/stdlib/commit/d8cb4b19ee3d31302acb0c26c52695928b5e37c7) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/logcdf` [(#16826)](https://github.com/stdlib-js/stdlib/pull/16826) _(by Razeen Shaheed)_
+-   [`e496763`](https://github.com/stdlib-js/stdlib/commit/e4967630b9c7761cc7a8fc42b5769fd187c14604) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/median` [(#16829)](https://github.com/stdlib-js/stdlib/pull/16829) _(by Razeen Shaheed)_
+-   [`c1c04fe`](https://github.com/stdlib-js/stdlib/commit/c1c04fedb76c60a42128c1a27d3ffd1fe7901d53) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/cdf` [(#16825)](https://github.com/stdlib-js/stdlib/pull/16825) _(by Razeen Shaheed)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`7d32827`](https://github.com/stdlib-js/stdlib/commit/7d32827ffec50aa3b689db5f5b3a52b9d383af2c) - **test:** migrate `stats/base/dists/frechet/cdf` to ULP-based assertions [(#16242)](https://github.com/stdlib-js/stdlib/pull/16242) _(by Athan Reines)_
 -   [`864fee6`](https://github.com/stdlib-js/stdlib/commit/864fee653901caaf3cee6fc46e002fd0386306ae) - **test:** migrate `stats/base/dists/frechet/quantile` to ULP-based assertions [(#15574)](https://github.com/stdlib-js/stdlib/pull/15574) _(by Athan Reines)_
@@ -75,11 +86,12 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 6 people contributed to this release. Thank you to the following contributors:
+A total of 7 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Lokesh Ranjan
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Shubham
 -   Siddhartha Mondal
 -   anee3
